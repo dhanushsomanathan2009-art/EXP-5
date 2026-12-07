@@ -58,10 +58,10 @@ In a Zener voltage regulator, the Zener diode is connected in reverse bias in pa
 5. Plot a graph of load resistance RL (x-axis) versus output voltage Vo (y-axis).
 
 ## CIRCUIT DIAGRAM
+<img width="1600" height="850" alt="image" src="https://github.com/user-attachments/assets/e20826cd-094b-416d-893b-9dcbc8569a46" />
 
 ### A. Line regulation
 
-<img width="1600" height="850" alt="image" src="https://github.com/user-attachments/assets/db867d04-6a87-43c5-81c5-3a09198dce46" />
 <img width="1280" height="543" alt="image" src="https://github.com/user-attachments/assets/deac2544-ab65-422c-8944-0ce3741a9151" />
 
 
